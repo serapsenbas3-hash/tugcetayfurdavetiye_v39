@@ -1,0 +1,63 @@
+
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tuğçe & Tayfur - Davetiye</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+
+    <!-- 1. Sayfa -->
+    <section id="page1" class="page">
+      <div class="bg" style="background-image:url('images/ahlar_koprusu.jpg')"></div>
+      <div class="content">
+        <h1 class="names">Tuğçe &amp; Tayfur</h1>
+        <p class="lead">Bir ömür boyu sürecek beraberliğimize ilk adımı atarken siz değerli dostlarımızı aramızda görmekten mutluluk duyarız.</p>
+        <p class="scroll-hint">Detaylar için aşağı kaydırınız.</p>
+      </div>
+    </section>
+
+    <!-- 2. Sayfa -->
+    <section id="page2" class="page green-bg">
+      <div class="bg" style="background-image:url('images/cerceve.jpg')"></div>
+      <div class="content">
+        <div class="info-box">
+          <h2>Düğün Bilgileri</h2>
+          <p><strong>Adres:</strong> Denizköşkler, Dr. Sadık Ahmet Cd. No:35, 34315 Avcılar/İstanbul</p>
+          <p><strong>Tarih:</strong> 4 Ekim 2025 Cumartesi</p>
+          <p><strong>Saat:</strong> 19:00 — <strong>Nikah:</strong> 19:15</p>
+          <p><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Ezo%20Davet%2033%20Denizköşkler%20Dr.%20Sadık%20Ahmet%20Cd.%2034315%20Avcılar" target="_blank" rel="noopener">Yol Tarifi</a></p>
+          <p id="countdown"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Sayfa -->
+    <section id="page3" class="page">
+      <div class="bg" style="background-image:url('images/isteme.jpg')"></div>
+      <div class="content">
+        <div class="form-area" id="formArea">
+          <h2>Katılım Bildirimi</h2>
+          <form id="katilimForm" action="https://formsubmit.co/tt16052025@gmail.com" method="POST">
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_subject" value="Düğün Katılım Bildirimi" />
+            <input type="text" name="Ad Soyad" placeholder="Adınız Soyadınız" required />
+            <input type="number" name="Katılımcı Sayısı" placeholder="Katılımcı Sayısı" required min="1" />
+            <button type="submit" class="green">Gönder</button>
+          </form>
+
+          <div id="tesekkurMesaji" class="thankyou" style="display:none;">
+            <p>Teşekkürler. Düğünde görüşürüz 🎉</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+
+:root{
+  --green:#198754;
+  --overlay: rgba(255,255,255,0.6);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family: 'Times New Roman', Times, serif;color:#000;}
+.page{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(4px) saturate(0.95);opacity:0.75;}
+.page .content{position:relative;z-index:2;max-width:900px;width:100%;padding:40px;display:flex;flex-direction:column;align-items:center;text-align:center;}
+.names{font-size:48px;font-weight:700;font-style:italic;margin:0 0 20px;color:#000;}
+.lead{font-size:20px;font-style:italic;margin:0 0 60px;color:#000;}
+.scroll-hint{font-family:Calibri,Arial, sans-serif;font-size:14px;margin-top:auto;opacity:0.95;color:#000;}
+.green-bg{background:linear-gradient(180deg, rgba(230,250,240,0.6), rgba(220,250,220,0.6));}
+.info-box{background: rgba(255,255,255,0.7);padding:28px;border-radius:12px;max-width:640px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,0.12);}
+.info-box h2{font-size:28px;margin:0 0 12px;}
+.info-box p{font-size:18px;margin:6px 0;}
+.map-btn{display:inline-block;margin-top:12px;padding:10px 18px;background:var(--green);color:white;border-radius:8px;text-decoration:none;}
+#countdown{margin-top:12px;font-weight:700;}
+.form-area{margin-top:auto;margin-bottom:30px;background:rgba(255,255,255,0.85);padding:18px;border-radius:8px;max-width:380px;width:90%;box-shadow:0 8px 20px rgba(0,0,0,0.15);}
+.form-area h2{margin:0 0 12px;font-size:22px;}
+.form-area form{display:flex;flex-direction:column;gap:12px;}
+.form-area input[type="text"], .form-area input[type="number"]{padding:10px;border:1px solid #aaa;border-radius:4px;font-size:16px;width:100%;}
+button.green{background:var(--green);color:#fff;border:none;padding:10px 14px;border-radius:6px;font-size:16px;cursor:pointer;}
+.thankyou{padding:18px;text-align:center;font-size:18px;color:#0b6623;}
+@media (max-width:600px){
+  .names{font-size:36px;}
+  .lead{font-size:16px;padding:0 12px;}
+  .info-box p{font-size:16px;}
+}
